@@ -3,11 +3,11 @@ import { PolicyPage } from "@/components/policy-page";
 import { STORE, fullAddress } from "@/lib/store-info";
 
 export const Route = createFileRoute("/terms")({
-  head: () => ({ meta: [{ title: "شروط الخدمة | أيقونة ستور" }, { name: "description", content: "الشروط والأحكام المنظمة لاستخدام متجر أيقونة ستور والشراء منه." }, { property: "og:title", content: "شروط الخدمة | أيقونة ستور" }, { property: "og:description", content: "الشروط والأحكام المنظمة لاستخدام متجر أيقونة ستور والشراء منه." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "شروط الخدمة | رحاب ستور" }, { name: "description", content: "الشروط والأحكام المنظمة لاستخدام متجر رحاب ستور والشراء منه." }, { property: "og:title", content: "شروط الخدمة | رحاب ستور" }, { property: "og:description", content: "الشروط والأحكام المنظمة لاستخدام متجر رحاب ستور والشراء منه." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: () => (
     <PolicyPage title="شروط الخدمة">
       <h2>1. التعريف</h2>
-      <p>يُدار هذا المتجر من قبل {STORE.nameAr}، سجل تجاري رقم {STORE.crNumber}، الرقم الضريبي {STORE.vatNumber}، وعنوانها: {fullAddress()}. باستخدامك للمتجر فإنك توافق على هذه الشروط.</p>
+      <p>يُدار هذا المتجر من قبل {STORE.nameAr}، سجل تجاري رقم {STORE.crNumber}، وعنوانها: {fullAddress()}. باستخدامك للمتجر فإنك توافق على هذه الشروط.</p>
       <h2>2. الأهلية</h2>
       <p>يجب أن يكون عمر المستخدم 18 عامًا فأكثر أو يستخدم المتجر بإشراف ولي الأمر.</p>
       <h2>3. المنتجات والأسعار</h2>

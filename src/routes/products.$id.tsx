@@ -15,7 +15,7 @@ export const Route = createFileRoute("/products/$id")({
   },
   head: ({ loaderData }) => loaderData ? {
     meta: [
-      { title: `${loaderData.name} | أيقونة ستور` },
+      { title: `${loaderData.name} | رحاب ستور` },
       { name: "description", content: loaderData.description.slice(0, 155) },
       { property: "og:title", content: loaderData.name },
       { property: "og:description", content: loaderData.description.slice(0, 155) },

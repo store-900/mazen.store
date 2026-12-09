@@ -3,7 +3,7 @@ import { PolicyPage } from "@/components/policy-page";
 import { STORE } from "@/lib/store-info";
 
 export const Route = createFileRoute("/refund-policy")({
-  head: () => ({ meta: [{ title: "سياسة الاسترداد والإلغاء | أيقونة ستور" }, { name: "description", content: "شروط إرجاع المنتجات واستبدالها وإلغاء الطلبات واسترداد المبالغ في متجر أيقونة ستور." }, { property: "og:title", content: "سياسة الاسترداد والإلغاء | أيقونة ستور" }, { property: "og:description", content: "شروط إرجاع المنتجات واستبدالها وإلغاء الطلبات واسترداد المبالغ في متجر أيقونة ستور." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "سياسة الاسترداد والإلغاء | رحاب ستور" }, { name: "description", content: "شروط إرجاع المنتجات واستبدالها وإلغاء الطلبات واسترداد المبالغ في متجر رحاب ستور." }, { property: "og:title", content: "سياسة الاسترداد والإلغاء | رحاب ستور" }, { property: "og:description", content: "شروط إرجاع المنتجات واستبدالها وإلغاء الطلبات واسترداد المبالغ في متجر رحاب ستور." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: () => (
     <PolicyPage title="سياسة الاسترداد والإلغاء">
       <p>نلتزم بأحكام نظام التجارة الإلكترونية ونظام حماية المستهلك في المملكة العربية السعودية.</p>

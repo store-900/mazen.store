@@ -3,7 +3,7 @@ import { PolicyPage } from "@/components/policy-page";
 import { STORE } from "@/lib/store-info";
 
 export const Route = createFileRoute("/privacy-policy")({
-  head: () => ({ meta: [{ title: "سياسة الخصوصية | أيقونة ستور" }, { name: "description", content: "كيف يجمع متجر أيقونة ستور بيانات العملاء ويستخدمها ويحميها." }, { property: "og:title", content: "سياسة الخصوصية | أيقونة ستور" }, { property: "og:description", content: "كيف يجمع متجر أيقونة ستور بيانات العملاء ويستخدمها ويحميها." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "سياسة الخصوصية | رحاب ستور" }, { name: "description", content: "كيف يجمع متجر رحاب ستور بيانات العملاء ويستخدمها ويحميها." }, { property: "og:title", content: "سياسة الخصوصية | رحاب ستور" }, { property: "og:description", content: "كيف يجمع متجر رحاب ستور بيانات العملاء ويستخدمها ويحميها." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: () => (
     <PolicyPage title="سياسة الخصوصية">
       <p>تحترم {STORE.nameAr} خصوصيتك وتلتزم بحماية بياناتك الشخصية وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية.</p>

@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { STORE } from "@/lib/store-info";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "أيقونة ستور | إكسسوارات آبل والشواحن الأصلية" }, { name: "description", content: "تسوق إكسسوارات آيفون وآيباد والشواحن والسماعات وكاميرات السيارة بأسعار شاملة الضريبة وشحن لكل المملكة." }, { property: "og:title", content: "أيقونة ستور | إكسسوارات آبل والشواحن الأصلية" }, { property: "og:description", content: "تسوق إكسسوارات آيفون وآيباد والشواحن والسماعات وكاميرات السيارة بأسعار شاملة الضريبة وشحن لكل المملكة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "رحاب ستور | إكسسوارات آبل والشواحن الأصلية" }, { name: "description", content: "تسوق إكسسوارات آيفون وآيباد والشواحن والسماعات وكاميرات السيارة بأسعار شاملة الضريبة وشحن لكل المملكة." }, { property: "og:title", content: "رحاب ستور | إكسسوارات آبل والشواحن الأصلية" }, { property: "og:description", content: "تسوق إكسسوارات آيفون وآيباد والشواحن والسماعات وكاميرات السيارة بأسعار شاملة الضريبة وشحن لكل المملكة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Index,
 });
 

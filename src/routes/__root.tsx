@@ -85,11 +85,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "أيقونة ستور | إكسسوارات آبل والشواحن" },
-      { name: "description", content: "متجر أيقونة ستور لإكسسوارات آيفون وآيباد والشواحن والسماعات في السعودية" },
+      { title: "رحاب ستور | إكسسوارات آبل والشواحن" },
+      { name: "description", content: "متجر رحاب ستور لإكسسوارات آيفون وآيباد والشواحن والسماعات في السعودية" },
       
-      { property: "og:title", content: "أيقونة ستور | إكسسوارات آبل والشواحن" },
-      { property: "og:description", content: "متجر أيقونة ستور لإكسسوارات آيفون وآيباد والشواحن والسماعات في السعودية" },
+      { property: "og:title", content: "رحاب ستور | إكسسوارات آبل والشواحن" },
+      { property: "og:description", content: "متجر رحاب ستور لإكسسوارات آيفون وآيباد والشواحن والسماعات في السعودية" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       

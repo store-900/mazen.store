@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 const PER = 24;
 export const Route = createFileRoute("/products/")({
   validateSearch: z.object({ category: z.string().optional(), q: z.string().optional(), page: z.number().default(1).catch(1) }),
-  head: () => ({ meta: [{ title: "جميع المنتجات | أيقونة ستور" }, { name: "description", content: "تصفح أكثر من 250 منتجًا من إكسسوارات آبل والشواحن والسماعات وملحقات السيارة." }, { property: "og:title", content: "جميع المنتجات | أيقونة ستور" }, { property: "og:description", content: "تصفح أكثر من 250 منتجًا من إكسسوارات آبل والشواحن والسماعات وملحقات السيارة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "جميع المنتجات | رحاب ستور" }, { name: "description", content: "تصفح أكثر من 250 منتجًا من إكسسوارات آبل والشواحن والسماعات وملحقات السيارة." }, { property: "og:title", content: "جميع المنتجات | رحاب ستور" }, { property: "og:description", content: "تصفح أكثر من 250 منتجًا من إكسسوارات آبل والشواحن والسماعات وملحقات السيارة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Products,
 });
 

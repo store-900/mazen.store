@@ -3,7 +3,7 @@ import { Mail, Phone, MapPin, Clock, FileText } from "lucide-react";
 import { STORE, fullAddress } from "@/lib/store-info";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({ meta: [{ title: "اتصل بنا | أيقونة ستور" }, { name: "description", content: "معلومات التواصل الرسمية مع متجر أيقونة ستور: البريد الإلكتروني ورقم الجوال والعنوان الوطني." }, { property: "og:title", content: "اتصل بنا | أيقونة ستور" }, { property: "og:description", content: "معلومات التواصل الرسمية مع متجر أيقونة ستور: البريد الإلكتروني ورقم الجوال والعنوان الوطني." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "اتصل بنا | رحاب ستور" }, { name: "description", content: "معلومات التواصل الرسمية مع متجر رحاب ستور: البريد الإلكتروني ورقم الجوال والعنوان الوطني." }, { property: "og:title", content: "اتصل بنا | رحاب ستور" }, { property: "og:description", content: "معلومات التواصل الرسمية مع متجر رحاب ستور: البريد الإلكتروني ورقم الجوال والعنوان الوطني." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Contact,
 });
 
@@ -13,7 +13,7 @@ function Contact() {
     { icon: Phone, t: "الجوال / خدمة العملاء", v: <a href={`tel:${STORE.phone.replace(/\s/g, "")}`} dir="ltr">{STORE.phone}</a> },
     { icon: Clock, t: "أوقات العمل", v: STORE.workingHours },
     { icon: MapPin, t: "العنوان الوطني", v: fullAddress() },
-    { icon: FileText, t: "البيانات النظامية", v: <>{STORE.nameAr}<br />السجل التجاري: {STORE.crNumber}<br />الرقم الضريبي: {STORE.vatNumber}</> },
+    { icon: FileText, t: "البيانات النظامية", v: <>{STORE.nameAr}<br />السجل التجاري: {STORE.crNumber}</> },
   ];
   return (
     <div className="mx-auto max-w-4xl px-4 py-12">

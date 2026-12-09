@@ -4,7 +4,7 @@ import { STORE } from "@/lib/store-info";
 import { SHIPPING_FEE, FREE_SHIPPING_FROM } from "@/lib/pricing";
 
 export const Route = createFileRoute("/shipping-policy")({
-  head: () => ({ meta: [{ title: "سياسة الشحن والتوصيل | أيقونة ستور" }, { name: "description", content: "مناطق التوصيل ومدد الشحن وشركات النقل ورسوم الشحن في متجر أيقونة ستور." }, { property: "og:title", content: "سياسة الشحن والتوصيل | أيقونة ستور" }, { property: "og:description", content: "مناطق التوصيل ومدد الشحن وشركات النقل ورسوم الشحن في متجر أيقونة ستور." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "سياسة الشحن والتوصيل | رحاب ستور" }, { name: "description", content: "مناطق التوصيل ومدد الشحن وشركات النقل ورسوم الشحن في متجر رحاب ستور." }, { property: "og:title", content: "سياسة الشحن والتوصيل | رحاب ستور" }, { property: "og:description", content: "مناطق التوصيل ومدد الشحن وشركات النقل ورسوم الشحن في متجر رحاب ستور." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: () => (
     <PolicyPage title="سياسة الشحن والتوصيل">
       <h2>1. مناطق التوصيل</h2>

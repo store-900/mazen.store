@@ -42,7 +42,7 @@ export function SiteFooter() {
       <div className="border-t border-primary-foreground/15">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs opacity-80 md:flex-row md:justify-between">
           <span>© {new Date().getFullYear()} {STORE.nameAr}. جميع الحقوق محفوظة.</span>
-          <span className="flex flex-wrap gap-x-4 gap-y-1"><span className="flex items-center gap-1"><FileText className="h-3.5 w-3.5" />السجل التجاري: {STORE.crNumber}</span><span>الرقم الضريبي: {STORE.vatNumber}</span></span>
+          <span className="flex flex-wrap gap-x-4 gap-y-1"><span className="flex items-center gap-1"><FileText className="h-3.5 w-3.5" />السجل التجاري: {STORE.crNumber}</span></span>
         </div>
       </div>
     </footer>

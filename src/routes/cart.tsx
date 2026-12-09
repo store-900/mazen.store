@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { OrderSummary } from "@/components/order-summary";
 
 export const Route = createFileRoute("/cart")({
-  head: () => ({ meta: [{ title: "سلة المشتريات | أيقونة ستور" }, { name: "description", content: "راجع المنتجات في سلتك قبل إتمام الطلب." }, { property: "og:title", content: "سلة المشتريات | أيقونة ستور" }, { property: "og:description", content: "راجع المنتجات في سلتك قبل إتمام الطلب." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "سلة المشتريات | رحاب ستور" }, { name: "description", content: "راجع المنتجات في سلتك قبل إتمام الطلب." }, { property: "og:title", content: "سلة المشتريات | رحاب ستور" }, { property: "og:description", content: "راجع المنتجات في سلتك قبل إتمام الطلب." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Cart,
 });
 

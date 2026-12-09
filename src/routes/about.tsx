@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { STORE, fullAddress } from "@/lib/store-info";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({ meta: [{ title: "من نحن | أيقونة ستور" }, { name: "description", content: "تعرف على مؤسسة أيقونة التقنية للتجارة، متجر متخصص في إكسسوارات آبل والشواحن." }, { property: "og:title", content: "من نحن | أيقونة ستور" }, { property: "og:description", content: "تعرف على مؤسسة أيقونة التقنية للتجارة، متجر متخصص في إكسسوارات آبل والشواحن." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "من نحن | رحاب ستور" }, { name: "description", content: "تعرف على مؤسسة رحاب مشبب مسعر المعاوي التجارية، متجر متخصص في إكسسوارات آبل والشواحن." }, { property: "og:title", content: "من نحن | رحاب ستور" }, { property: "og:description", content: "تعرف على مؤسسة رحاب مشبب مسعر المعاوي التجارية، متجر متخصص في إكسسوارات آبل والشواحن." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: About,
 });
 

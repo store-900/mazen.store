@@ -11,7 +11,7 @@ import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
 
 export const Route = createFileRoute("/checkout")({
-  head: () => ({ meta: [{ title: "إتمام الطلب | أيقونة ستور" }, { name: "description", content: "أدخل بيانات الشحن وأكمل طلبك بأمان." }, { property: "og:title", content: "إتمام الطلب | أيقونة ستور" }, { property: "og:description", content: "أدخل بيانات الشحن وأكمل طلبك بأمان." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "إتمام الطلب | رحاب ستور" }, { name: "description", content: "أدخل بيانات الشحن وأكمل طلبك بأمان." }, { property: "og:title", content: "إتمام الطلب | رحاب ستور" }, { property: "og:description", content: "أدخل بيانات الشحن وأكمل طلبك بأمان." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Checkout,
 });
 
@@ -44,7 +44,7 @@ function Checkout() {
           <div className="flex flex-wrap items-start justify-between gap-4 border-b border-border pb-5">
             <div className="flex items-center gap-3">
               <img src={STORE.logo} alt={`شعار ${STORE.brandAr}`} className="h-12 w-12" />
-              <div className="text-sm"><div className="font-bold">{STORE.nameAr}</div><div className="text-muted-foreground">س.ت: {STORE.crNumber} • الرقم الضريبي: {STORE.vatNumber}</div><div className="text-muted-foreground">{fullAddress()}</div></div>
+              <div className="text-sm"><div className="font-bold">{STORE.nameAr}</div><div className="text-muted-foreground">س.ت: {STORE.crNumber}</div><div className="text-muted-foreground">{fullAddress()}</div></div>
             </div>
             <div className="text-sm"><div className="text-lg font-extrabold">فاتورة ضريبية مبسطة</div><div>رقم: {invoice.no}</div><div>التاريخ: {invoice.date}</div></div>
           </div>
